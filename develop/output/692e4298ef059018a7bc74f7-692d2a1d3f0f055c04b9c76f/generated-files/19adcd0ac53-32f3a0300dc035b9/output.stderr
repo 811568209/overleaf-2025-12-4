@@ -1,0 +1,11 @@
+Latexmk: Missing input file 'frog.jpg' message in .log file:
+  LaTeX Warning: File `frog.jpg' not found on input line 46.
+Latexmk: Missing bbl file 'output.bbl' in following:
+ No file output.bbl.
+Latexmk: Using bibtex to make bibliography file(s).
+Latexmk: Missing input file 'frog.jpg' message in .log file:
+  LaTeX Warning: File `frog.jpg' not found on input line 46.
+Latexmk: Using bibtex to make bibliography file(s).
+Latexmk: Missing input file 'frog.jpg' message in .log file:
+  LaTeX Warning: File `frog.jpg' not found on input line 46.
+Latexmk: Using bibtex to make bibliography file(s).

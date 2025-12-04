@@ -1,0 +1,13 @@
+Rc files read:
+  /etc/LatexMk
+Latexmk: This is Latexmk, John Collins, 15 June 2025. Version 4.87.
+Latexmk: Changing directory to '/compile/'
+Latexmk: Nothing to do for 'main.tex'.
+Latexmk: All targets (output.pdf) are up-to-date
+Collected error summary (may duplicate other messages):
+  pdflatex: gave an error in previous invocation of latexmk.
+Latexmk: Undoing directory change
+Processing time = 0.00, of which invoked processes = 0, other = 0.00.
+Elapsed clock time = 0.00.
+Number of rules run = 0
+
